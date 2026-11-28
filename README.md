@@ -16,9 +16,11 @@ I may update this note later, but every line after this one is written by AI. En
 - Every project exists because of a grievance with modern software, and aims to be a smaller, more focused alternative.
 - None of them requires an account, subscription or payment to use.
 
-Licensing is not identical everywhere: most projects are under the Unlicense, but PersonaliDy keeps iD's ISC license because it is a fork.
+Licensing is not identical everywhere: most projects are under the Unlicense, but the forks keep their original licenses: PersonaliDy keeps iD's ISC license and ThornsTube keeps FreeTube's AGPL-3.0.
 
 ## Projects
+
+The same list is also available as a website: <https://doggydoggywhatnow.github.io/Hack-Zone/>.
 
 | Project | Goal of the software |
 |:--|:--|
@@ -28,4 +30,6 @@ Licensing is not identical everywhere: most projects are under the Unlicense, bu
 | [lib-Peep](https://github.com/Doggydoggywhatnow/lib-Peep) | "Liberated Peep": Peep's playback kernel as a tiny assembly library (WAV and FLAC decoding for x86-64 and ARM64) that any program able to call C can use. |
 | [Peep](https://github.com/Doggydoggywhatnow/Peep) | A minimalist music player that is just a screen: the album cover is the whole interface. Written in x86-64 assembly, with no network code, telemetry or library database. |
 | [PersonaliDy](https://github.com/Doggydoggywhatnow/PersonaliDy) | A fork of the OpenStreetMap iD editor that adds power-mapping features for experienced users: rapid node placement, quickdraw, zoom preferences and Node2Area. |
+| [PlantCraft](https://github.com/Doggydoggywhatnow/PlantCraft) | A Minecraft: Java Edition (Fabric) mod that adds plants based on real botanical species, named by their scientific binomial. Each plant is one sourced data file, from which textures, world generation and game uses are built. |
 | [THC](https://github.com/Doggydoggywhatnow/THC) | A lightweight multimedia player written in C for the music and videos you already own, with a streaming-service-style browsing and watch-history experience but no accounts or uploads. |
+| [ThornsTube](https://github.com/Doggydoggywhatnow/ThornsTube) | A free, open source YouTube app that blocks ads and sponsors: a fork of FreeTube with the Electron shell replaced by Tauri 2, so it does not rely on Chromium. |
