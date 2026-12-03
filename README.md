@@ -26,6 +26,8 @@ The same list is also available as a website: <https://doggydoggywhatnow.github.
 |:--|:--|
 | [8tris](https://github.com/Doggydoggywhatnow/8tris) | A minimal, endlessly customizable Tetris as one small native program: any board size, custom pieces, themes, sounds, keys and pace. |
 | [Adderall](https://github.com/Doggydoggywhatnow/Adderall) | A grid-based habit tracker written in C: one row of cells per habit, one cell per day, stored locally with no accounts or subscriptions. |
+| [dBrowse](https://github.com/Doggydoggywhatnow/dBrowse) | A small Android app that removes browsers, including the ones built into the OS such as Vanadium on GrapheneOS or Chrome on stock Android. It uses Shizuku instead of root, and has no internet permission, analytics or accounts. |
+| [Eel](https://github.com/Doggydoggywhatnow/Eel) | A gentle timer that asks what you came to your computer to do. Set one task and a time, and when it is up Eel nudges you to turn the computer off and go see someone. No accounts and no network code of any kind. |
 | [Exhaust](https://github.com/Doggydoggywhatnow/Exhaust) | A private, native notepad aiming for feature parity with Obsidian: plain Markdown notes, journals, knowledge bases and project plans linked together, with no network, telemetry or accounts by default. |
 | [lib-Peep](https://github.com/Doggydoggywhatnow/lib-Peep) | "Liberated Peep": Peep's playback kernel as a tiny assembly library (WAV and FLAC decoding for x86-64 and ARM64) that any program able to call C can use. |
 | [Peep](https://github.com/Doggydoggywhatnow/Peep) | A minimalist music player that is just a screen: the album cover is the whole interface. Written in x86-64 assembly, with no network code, telemetry or library database. |
