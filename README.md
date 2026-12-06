@@ -26,6 +26,7 @@ The same list is also available as a website: <https://doggydoggywhatnow.github.
 |:--|:--|
 | [8tris](https://github.com/Doggydoggywhatnow/8tris) | A minimal, endlessly customizable Tetris as one small native program: any board size, custom pieces, themes, sounds, keys and pace. |
 | [Adderall](https://github.com/Doggydoggywhatnow/Adderall) | A grid-based habit tracker written in C: one row of cells per habit, one cell per day, stored locally with no accounts or subscriptions. |
+| [D3Rocks](https://github.com/Doggydoggywhatnow/D3Rocks) | A single-page site about vitamin D3, with quotes from researchers, its place on the WHO List of Essential Medicines, and what deficiency does to bones and muscles. |
 | [dBrowse](https://github.com/Doggydoggywhatnow/dBrowse) | A small Android app that removes browsers, including the ones built into the OS such as Vanadium on GrapheneOS or Chrome on stock Android. It uses Shizuku instead of root, and has no internet permission, analytics or accounts. |
 | [Eel](https://github.com/Doggydoggywhatnow/Eel) | A gentle timer that asks what you came to your computer to do. Set one task and a time, and when it is up Eel nudges you to turn the computer off and go see someone. No accounts and no network code of any kind. |
 | [Exhaust](https://github.com/Doggydoggywhatnow/Exhaust) | A private, native notepad aiming for feature parity with Obsidian: plain Markdown notes, journals, knowledge bases and project plans linked together, with no network, telemetry or accounts by default. |
